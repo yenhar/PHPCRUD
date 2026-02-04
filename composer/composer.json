@@ -1,0 +1,16 @@
+{
+  "name": "ajran/composer",
+  "autoload": {
+    "psr-4": {
+      "Ajran\\testing\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "harienne"
+    }
+  ],
+  "require": {
+    "guzzlehttp/guzzle": "^7.10"
+  }
+}
